@@ -101,7 +101,7 @@ details.acc{border-bottom:1px solid var(--line,rgba(127,127,127,.25))}
 details.acc summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:1.1rem;display:flex;justify-content:space-between;gap:12px}
 details.acc summary::after{content:'+';font-size:1.4rem;line-height:1;color:var(--accent)}
 details.acc[open] summary::after{content:'−'}
-details.acc .in{padding:0 0 18px}
+details.acc>.in{padding:0 0 18px}
 
 /* версия для слабовидящих */
 html[data-hc="1"] body,html[data-hc="1"] body *{background:#000!important;color:#ff0!important;border-color:#ff0!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
